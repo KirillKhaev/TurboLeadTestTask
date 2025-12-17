@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain",
+    "langchain-openai",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "sales_agent": "turbo_lead_agent.graph:graph"
+  }
+}
